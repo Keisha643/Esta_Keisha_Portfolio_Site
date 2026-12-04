@@ -1,7 +1,7 @@
 @use '../abstracts';
 
 #main-hero {
-    min-height: 70vh;
+    min-height: 100vh;
 
     display: flex;
     flex-direction: column;
@@ -10,12 +10,47 @@
 
     text-align: center;
 
-    p:first-of-type {
-        font-size: 1.5rem;
+    padding: 2rem;
+
+    background:
+        radial-gradient(circle at top left,
+        rgba(124,58,237,.25),
+        transparent 50%);
+
+    .eyebrow {
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        color: $secondary;
+        margin-bottom: 1rem;
     }
 
-    p:last-of-type {
-        font-size: 3rem;
-        font-weight: bold;
+    h3 {
+        max-width: 800px;
+        font-size: clamp(3rem, 8vw, 6rem);
+        margin-bottom: 1rem;
+    }
+
+    .hero-copy {
+        max-width: 700px;
+        color: $text-muted;
+        margin-bottom: 2rem;
+    }
+
+    .cta-btn {
+        padding: 1rem 2rem;
+
+        background: linear-gradient(
+            135deg,
+            $primary,
+            $secondary
+        );
+
+        border-radius: 100px;
+
+        transition: $transition;
+
+        &:hover {
+            transform: translateY(-5px);
+        }
     }
 }

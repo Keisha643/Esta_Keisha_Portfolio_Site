@@ -1,0 +1,34 @@
+body {
+    background: $bg;
+    color: $text;
+    font-family: "Inter", sans-serif;
+    overflow-x: hidden;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 8rem;
+}
+
+section {
+    padding: 5rem 1.5rem;
+}
+
+h2 {
+    font-size: clamp(2rem, 5vw, 4rem);
+    margin-bottom: 2rem;
+}
+
+h3 {
+    font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+p {
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
