@@ -1,15 +1,4 @@
-// @use 'fonts';
-
-// $primary-color: #303030;
-// $secondary-color: #1f1f1f;
-// $accent-color: #7f32cd;
-// $body-text-color: #333;
-// $heading-font-family: 'cantarellregular', helvetica, arial;
-// $body-font-family: helvetica,arial, sans-serif;
-// $base-font-size: 18px;
-// $base-font-weight: 400;
-
-
+// Colours
 $primary: #7c3aed;
 $secondary: #38bdf8;
 $bg: #0f172a;
@@ -19,3 +8,19 @@ $text: #f8fafc;
 $text-muted: #94a3b8;
 $radius: 20px;
 $transition: all 0.3s ease;
+
+// Typography
+$heading-font: "Poppins", sans-serif;
+$body-font: "Inter", sans-serif;
+
+// Spacing
+$spacing-xs: 0.5rem;
+$spacing-sm: 1rem;
+$spacing-md: 2rem;
+$spacing-lg: 4rem;
+$spacing-xl: 6rem;
+
+// Radius
+$radius-sm: 8px;
+$radius-md: 16px;
+$radius-lg: 24px;
