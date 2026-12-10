@@ -1,0 +1,41 @@
+@use '../abstracts' as *;
+
+#about-preview {
+  @include section-spacing;
+  background: linear-gradient(
+            63deg,
+            $primary,
+            $secondary
+        );
+  text-align: center;
+
+  a {
+    color: $primary;
+    font-weight: 600;
+  }
+}
+
+#about-preview::after {
+  content: "";
+  display: block;
+  width: 150px;
+  height: 2px;
+  background: linear-gradient(
+      50deg,
+      $text
+  );
+  margin: 4rem auto 0;
+}
+
+.about-blob {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background:
+    radial-gradient(
+        circle,
+        rgba(124,58,237,.25),
+        transparent 70%
+      );
+  filter: blur(80px);
+}

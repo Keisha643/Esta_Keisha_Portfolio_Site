@@ -1,1 +1,85 @@
-@use '../abstracts';
+@use '../abstracts' as *;
+
+#cta {
+    @include section-spacing;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        $primary,
+        $secondary
+    );
+    color: $text;
+    p {
+        margin-bottom: 2rem;
+    }
+}
+
+.home-btn {
+    color: $text;
+    &:hover {
+        background: $bg;
+        color: $secondary;
+        border: 2px solid $bg-light;
+    }
+    padding: 10px;
+    margin: 20px;
+    border: 2px solid $secondary;
+    border-radius: 30px;
+    transition: .4s ease-in-out;
+}
+
+.learn-btn {
+    color: $text;
+    &:hover {
+        background: $bg-light;
+        color: $text-muted;
+        border: 2px solid $bg;
+    }
+    padding: 10px;
+    margin: 20px;
+    border: 2px solid $primary;
+    border-radius: 30px;
+    transition: .4s ease-in-out;
+}
+
+.project-btn {
+    color: $text;
+    &:hover {
+        background: $bg-light;
+        color: $text-muted;
+        border: 2px solid $bg;
+    }
+    padding: 10px;
+    margin: 20px;
+    border: 2px solid $secondary;
+    border-radius: 30px;
+    transition: .4s ease-in-out;
+}
+
+.contact-btn {
+    color: $text;
+    &:hover {
+        background: $bg-light;
+        color: $text-muted;
+        border: 2px solid $bg;
+    }
+    padding: 10px;
+    margin: 20px;
+    border: 2px solid $primary;
+    border-radius: 30px;
+    transition: .4s ease-in-out;
+}
+
+.resume-btn {
+    color: $text;
+    &:hover {
+        background: $bg-light;
+        color: $text-muted;
+        border: 2px solid $bg;
+    }
+    padding: 10px;
+    margin: 20px;
+    border: 2px solid $primary;
+    border-radius: 30px;
+    transition: .4s ease-in-out;
+}
