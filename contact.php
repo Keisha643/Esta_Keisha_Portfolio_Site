@@ -12,22 +12,7 @@
 
 
     <!-- HEADER -->
-    <header class="full-width-grid-con">
-        <div class="navigation">
-    <!-- NAVIGATION -->
-     <a href="index.html">
-            <img src="images/KE-Logo.svg" alt="Keisha Emylaine Esta logo" class="ke-logo">
-        </a>
-            <nav id="main-nav" class="col-span-2 m-col-start-8 m-col-end-13">
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="projects.html">Projects</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+    <?php include("includes/header.php"); ?>
 
 
     <main>
@@ -58,7 +43,7 @@
 
                     <li>
                         <strong>Phone Number:</strong>
-                        <a href="#">(+1) 548-881-4166</a>
+                        <a href="tel:+15488814166">(+1) 548-881-4166</a>
                     </li>
 
                     <li>
@@ -82,26 +67,53 @@
 
             <article>
                 <h2>Send a Message</h2>
-                <form action="#" method="post">
+                <form action="includes/sendmail.php" method="POST">
+
+                    <?php if(isset($_GET['success'])) : ?>
+                        <div class="success-message">Thank you! Your message has been sent successfully.</div>
+                    <?php endif; ?>
+
+                        <?php if(isset($_GET['error'])) : ?>
+                            <div class="error-message">Please complete all required fields.</div>
+                        <?php endif; ?>
+
                     <div class="form-group">
                         <label for="name">Full Name</label>
-                        <input type="text" id="name" name="name" required>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            required
+                            aria-required="true">
                     </div>
 
                     <div class="form-group">
                         <label for="email">Email Address</label>
-
-                        <input type="email" id="email" name="email" required>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            required
+                            aria-required="true">
                     </div>
 
                     <div class="form-group">
                         <label for="subject">Subject</label>
-                        <input type="text" id="subject" name="subject">
+                        <input
+                            type="text"
+                            id="subject"
+                            name="subject">
                     </div>
 
                     <div class="form-group">
                         <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="6" required></textarea>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            required
+                            aria-required="true">
+                        </textarea>
                     </div>
 
                     <button type="submit">
@@ -135,21 +147,8 @@
     
 
     <!-- FOOTER -->
-         <footer id="main-footer" class="grid-con center-grid-con">
-            <h2 class="visually-hidden">Portfolio Footer</h2>
-                <nav id="footer-nav" class="col-span-full m-col-start-6 m-col-end-9 l-col-start-5 l-col-end-8">
-                    <a href="index.html">
-                        <img src="images/KE-Logo.svg" alt="Keisha Emylaine Esta logo" class="ke-logo-footer" height="90">
-                    </a>
-                        <ul>
-                            <li><a href="index.html">Home</a></li>
-                            <li><a href="about.html">About</a></li>
-                            <li><a href="projects.html">Project</a></li>
-                            <li><a href="contact.html">Contact</a></li>
-                        </ul>
-                        <p class="col-span-full full">2026 Copyright @ Keisha Emylaine Esta</p>
-                </nav>
-         </footer>
+         <?php include("includes/footer.php"); ?>
+
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>

@@ -12,22 +12,7 @@
     
 
     <!-- HEADER -->
-    <header class="full-width-grid-con">
-        <div class="navigation">
-    <!-- NAVIGATION -->
-     <a href="index.html">
-            <img src="images/KE-Logo.svg" alt="Keisha Emylaine Esta logo" class="ke-logo">
-        </a>
-            <nav id="main-nav" class="col-span-2 m-col-start-8 m-col-end-13">
-                <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="projects.html">Projects</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </nav>
-        </div>
-    </header>
+    <?php include("includes/header.php"); ?>
 
 
     <main>
@@ -178,21 +163,8 @@
 
 
     <!-- FOOTER -->
-         <footer id="main-footer" class="grid-con center-grid-con">
-            <h2 class="visually-hidden">Portfolio Footer</h2>
-                <nav id="footer-nav" class="col-span-full m-col-start-6 m-col-end-9 l-col-start-5 l-col-end-8">
-                    <a href="index.html">
-                        <img src="images/KE-Logo.svg" alt="Keisha Emylaine Esta logo" class="ke-logo-footer" height="90">
-                    </a>
-                        <ul>
-                            <li><a href="index.html">Home</a></li>
-                            <li><a href="about.html">About</a></li>
-                            <li><a href="projects.html">Project</a></li>
-                            <li><a href="contact.html">Contact</a></li>
-                        </ul>
-                        <p class="col-span-full full">2026 Copyright @ Keisha Emylaine Esta</p>
-                </nav>
-         </footer>
+         <?php include("includes/footer.php"); ?>
+         
 
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
